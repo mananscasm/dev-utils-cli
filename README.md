@@ -10,6 +10,7 @@ This repository is designed to be useful, beginner-friendly, and contribution-fr
 
 - `bin/repo-health.mjs`: CLI script that checks whether a repo has contributor-ready basics.
 - `package.json`: package metadata and local script entry.
+- `docs/USAGE.md`: usage examples and checked files.
 - `docs/ROADMAP.md`: planned improvements and contribution ideas.
 - `.github/ISSUE_TEMPLATE`: structured issue templates.
 - `.github/workflows/repo-health.yml`: lightweight repository quality checks.
