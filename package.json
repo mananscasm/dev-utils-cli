@@ -1,0 +1,13 @@
+{
+  "name": "@mananscasm/dev-utils-cli",
+  "version": "0.1.0",
+  "description": "Small developer utilities for repository health, docs, and automation.",
+  "type": "module",
+  "bin": {
+    "repo-health": "./bin/repo-health.mjs"
+  },
+  "scripts": {
+    "repo-health": "node bin/repo-health.mjs"
+  },
+  "license": "MIT"
+}

@@ -8,14 +8,16 @@ This repository is designed to be useful, beginner-friendly, and contribution-fr
 
 ## Contents
 
+- `bin/repo-health.mjs`: CLI script that checks whether a repo has contributor-ready basics.
+- `package.json`: package metadata and local script entry.
 - `docs/ROADMAP.md`: planned improvements and contribution ideas.
 - `.github/ISSUE_TEMPLATE`: structured issue templates.
 - `.github/workflows/repo-health.yml`: lightweight repository quality checks.
 
 ## Getting Started
 
-1. Star the repo if it helps you.
-2. Open an issue for missing content or improvements.
+1. Run `npm run repo-health` from a repository root.
+2. Open an issue for missing checks or improvements.
 3. Pick a `good first issue` and submit a pull request.
 
 ## Contributing
